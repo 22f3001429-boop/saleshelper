@@ -1,0 +1,7 @@
+date,product_id,product_name,category,company,qty_sold,unit_price
+2025-10-01,P001,Classic Cotton T-Shirt,Apparel,YourCo,120,9.99
+2025-09-15,P004,A2 Cow Ghee 500 ml,Kitchen,YourCo,200,600.0
+2025-09-15,P002,A2 Cow Ghee 15 litre,Kitchen,YourCo,20,9500.0
+2025-09-15,P003,GIR Cow Ghee 500 ml,Kitchen,YourCo,19,800.0
+2025-09-15,P005,GIR Cow Ghee 1 Litre,Kitchen,YourCo,6,1900.0
+2025-10-05,P006,Stainless Steel Knife Set,Kitchen,YourCo,30,49.99

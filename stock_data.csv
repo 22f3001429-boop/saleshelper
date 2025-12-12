@@ -1,0 +1,7 @@
+product_id,stock_qty,warehouse,reorder_point
+P001,30,Delhi,20
+P002,50,Mumbai,25
+P003,15,Bangalore,10
+P004,10,Delhi,30
+P005,40,Kolkata,15
+P006,5,Chennai,8
